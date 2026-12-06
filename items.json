@@ -3,7 +3,8 @@
     { "id": "granthalu", "t": { "te": "గ్రంథాలు", "hi": "ग्रंथ", "en": "Scriptures" } },
     { "id": "stotralu", "t": { "te": "స్తోత్రాలు", "hi": "स्तोत्र", "en": "Stotras" } },
     { "id": "vedalu", "t": { "te": "వేదాలు", "hi": "वेद", "en": "Vedas" } },
-    { "id": "upanishattulu", "t": { "te": "ఉపనిషత్తులు", "hi": "उपनिषद", "en": "Upanishads" } }
+    { "id": "upanishattulu", "t": { "te": "ఉపనిషత్తులు", "hi": "उपनिषद", "en": "Upanishads" } },
+    { "id": "neeti-padyalu", "t": { "te": "నీతి పద్యాలు", "hi": "नीति पद्य", "en": "Neeti Padyalu" } }
   ],
   "items": [
     {
@@ -47,7 +48,22 @@
       "cat": "stotralu",
       "t": { "te": "లక్ష్మీ ధ్యాన స్లోకమ్", "hi": "लक्ष्मी ध्यान स्लोकम्", "en": "LakshmiDhyanaSlokam" },
       "k": "LakshmiDhyanaSlokam లక్ష్మీ ధ్యాన స్లోకమ్ लक्ष्मी ध्यान स्लोकम्"
+    },
+    {
+      "file": "ShivaTandavaStotram.html",
+      "g": "✦",
+      "cat": "stotralu",
+      "t": { "te": "శివ తండవ స్తోత్రమ్", "hi": "शिव तंडव स्तोत्रम्", "en": "ShivaTandavaStotram" },
+      "k": "ShivaTandavaStotram శివ తండవ స్తోత్రమ్ शिव तंडव स्तोत्रम्"
+    },
+    {
+      "file": "Vemana_Padyalu.html",
+      "g": "✦",
+      "cat": "neeti-padyalu",
+      "t": { "te": "వేమన పద్యాలు", "hi": "वेमन पद्य", "en": "Vemana Padyalu" },
+      "k": "Vemana Padyalu వేమన పద్యాలు वेमन पद्य"
     }
+
   ],
   "soon": {
     "te": ["కథలు", "వేదాలు", "ఉపనిషత్తులు"],
