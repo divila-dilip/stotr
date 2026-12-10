@@ -57,13 +57,12 @@
       "k": "ShivaTandavaStotram శివ తండవ స్తోత్రమ్ शिव तंडव स्तोत्रम्"
     },
     {
-      "file": "Vemana_Padyalu.html",
+      "file": "SriGaneshaShlokam.html",
       "g": "✦",
-      "cat": "neeti-padyalu",
-      "t": { "te": "వేమన పద్యాలు", "hi": "वेमन पद्य", "en": "Vemana Padyalu" },
-      "k": "Vemana Padyalu వేమన పద్యాలు वेमन पद्य"
+      "cat": "stotralu",
+      "t": { "te": "గణేశ శ్లోకమ్", "hi": "गणेश स्लोकम्", "en": "SriGaneshaShlokam" },
+      "k": "SriGaneshaShlokam గణేశ శ్లోకమ్ गणेश स्लोकम्"
     }
-
   ],
   "soon": {
     "te": ["కథలు", "వేదాలు", "ఉపనిషత్తులు"],
