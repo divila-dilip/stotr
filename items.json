@@ -8,52 +8,52 @@
   ],
   "items": [
     {
-      "file": "శ్రీమద్ భగవద్గీత(SrimadBhagavadGita_Telugu)_V1.0.html",
+      "file": "Srimad_BhagavadGita.html",
       "g": "ॐ",
       "cat": "granthalu",
       "t": { "te": "శ్రీమద్ భగవద్గీత", "hi": "श्रीमद् भगवद्गीता", "en": "Srimad Bhagavad Gita" },
       "k": "gita geeta bhagavad krishna arjuna గీత కృష్ణ"
     },
     {
-      "file": "శ్రీ లలితా సహస్రనామం(Sri Lalita Sahasranamam)_V1.0.html",
+      "file": "Sri_Lalita_Sahasranamam.html",
       "g": "❁",
       "cat": "stotralu",
       "t": { "te": "శ్రీ లలితా సహస్రనామం", "hi": "श्री ललिता सहस्रनाम", "en": "Sri Lalita Sahasranamam" },
       "k": "lalita sahasranama devi amma అమ్మవారు దేవి"
     },
     {
-      "file": "శ్రీ హనుమాన్ చాలీసా (Sri Hanuman Chalisa_Telugu)_V1.0.html",
+      "file": "Sri_Hanuman_Chalisa.html",
       "g": "✦",
       "cat": "stotralu",
       "t": { "te": "శ్రీ హనుమాన్ చాలీసా", "hi": "श्री हनुमान चालीसा", "en": "Sri Hanuman Chalisa" },
       "k": "hanuman chalisa anjaneya rama ఆంజనేయ"
     },
     {
-      "file": "శ్రీ వేంకటేశ్వర సుప్రభాతము (Sri Venkateswara Suprabhatam – Telugu _ Hindi).html",
+      "file": "Sri_Venkateswara_Suprabhatam.html",
       "g": "✺",
       "cat": "stotralu",
       "t": { "te": "శ్రీ వేంకటేశ్వర సుప్రభాతము", "hi": "श्री वेंकटेश्वर सुप्रभातम्", "en": "Sri Venkateswara Suprabhatam" },
       "k": "venkateswara suprabhatam balaji tirumala govinda తిరుమల"
     },
     {
-      "file": "lingashtakam.html",
+      "file": "Lingashtakam.html",
       "g": "✦",
       "cat": "stotralu",
       "t": { "te": "లిఙ్గాష్టకమ్", "hi": "लिङ्गाष्टकम्", "en": "Lingashtakam" },
       "k": "lingashtakam లిఙ్గాష్టకమ్ लिङ्गाष्टकम्"
     },
     {
-      "file": "LakshmiDhyanaSlokam.html",
+      "file": "Sri_Lakshmi_DhyanaSlokam.html",
       "g": "✦",
       "cat": "stotralu",
-      "t": { "te": "లక్ష్మీ ధ్యాన స్లోకమ్", "hi": "लक्ष्मी ध्यान स्लोकम्", "en": "LakshmiDhyanaSlokam" },
-      "k": "LakshmiDhyanaSlokam లక్ష్మీ ధ్యాన స్లోకమ్ लक्ष्मी ध्यान स्लोकम्"
+      "t": { "te": "శ్రీ లక్ష్మీ ధ్యాన స్లోకమ్", "hi": "श्री लक्ष्मी ध्यान स्लोकम्", "en": "Sri Lakshmi DhyanaSlokam" },
+      "k": "Sri Lakshmi DhyanaSlokam లక్ష్మీ ధ్యాన స్లోకమ్ लक्ष्मी ध्यान स्लोकम्"
     },
     {
-      "file": "ShivaTandavaStotram.html",
+      "file": "Shiva_Tandava_Stotram.html",
       "g": "✦",
       "cat": "stotralu",
-      "t": { "te": "శివ తండవ స్తోత్రమ్", "hi": "शिव तंडव स्तोत्रम्", "en": "ShivaTandavaStotram" },
+      "t": { "te": "శివ తండవ స్తోత్రమ్", "hi": "शिव तंडव स्तोत्रम्", "en": "Sri Shiva Tandava Stotram" },
       "k": "ShivaTandavaStotram శివ తండవ స్తోత్రమ్ शिव तंडव स्तोत्रम्"
     },
     {
@@ -64,12 +64,26 @@
       "k": "Vemana Padyalu వేమన పద్యాలు वेमन पद्य"
     },
     {
-      "file": "SriGaneshaShlokam.html",
+      "file": "Sri_Ganesha_Shlokam.html",
       "g": "✦",
       "cat": "stotralu",
-      "t": { "te": "గణేశ శ్లోకమ్", "hi": "गणेश स्लोकम्", "en": "SriGaneshaShlokam" },
-      "k": "SriGaneshaShlokam గణేశ శ్లోకమ్ गणेश स्लोकम्"
-    }
+      "t": { "te": "శ్రీ గణేశ శ్లోకమ్", "hi": "श्री गणेश स्लोकम्", "en": "Sri Ganesha Shlokam" },
+      "k": "Sri Ganesha Shlokam శ్రీ గణేశ శ్లోకమ్ श्री गणेश स्लोकम्"
+    },
+    {
+      "file": "Sri_Narasimha_MahaMantra.html",
+      "g": "✦",
+      "cat": "stotralu",
+      "t": { "te": "శ్రీ నరసింహ మహామంత్రమ్", "hi": "श्री नरसिंह महामंत्र", "en": "Sri Narasimha MahaMantra" },
+      "k": "Sri Narasimha MahaMantra శ్రీ నరసింహ మహామంత్రమ్ श्री नरसिंह महामंत्र"
+    },
+    {
+      "file": "Sri_Panchamukha_Hanumat_Kavacham.html",
+      "g": "✦",
+      "cat": "stotralu",
+      "t": { "te": "శ్రీ పంచముఖ హనుమాన్ కవచమ్", "hi": "श्री पंचमुख हनुमान कवच", "en": "Sri Panchamukha Hanumat Kavacham" },
+      "k": "Sri Panchamukha Hanumat Kavacham శ్రీ పంచముఖ హనుమాన్ కవచమ్ श्री पंचमुख हनुमान कवच"
+    } 
   ],
   "soon": {
     "te": ["కథలు", "వేదాలు", "ఉపనిషత్తులు"],
