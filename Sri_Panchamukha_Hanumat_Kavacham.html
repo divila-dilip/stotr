@@ -71,10 +71,18 @@ main{touch-action:pan-y}
 .chips .mb{margin-left:8px}
 @media (max-width:640px){.bar{flex-wrap:nowrap;padding:4px 10px}#info{display:none}.chips{flex-wrap:nowrap;overflow-x:auto;width:100%;gap:5px;scrollbar-width:none;-webkit-overflow-scrolling:touch}.chips::-webkit-scrollbar{display:none}.chips span{display:none}.chips button{flex:none;white-space:nowrap;padding:3px 10px;font-size:12px}.chips .mb{order:-1;margin-left:0}}
 </style>
+<style>
+.home-link{order:-2;flex:none;display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border-radius:999px;background:var(--neu);border:1px solid var(--div);color:var(--tx);text-decoration:none;font-weight:600;line-height:1;white-space:nowrap}
+.home-link:hover{background:var(--div)}
+.home-link .icon{font-size:18px;line-height:1}
+header h1{order:-1}
+@media(max-width:760px){header .home-link{padding:8px 10px}header .home-link span:last-child{display:none}}
+</style>
 </head>
 <body>
 <div id="top">
 <header>
+ <a class="home-link" href="index.html" aria-label="Go to home page"><span class="icon" aria-hidden="true">🏠</span><span>Home</span></a>
  <h1 id="ttl"></h1>
  <div class="seg" role="group" aria-label="Language"><button id="lte" aria-pressed="true" title="తెలుగు" aria-label="Telugu">తె</button><button id="lhi" aria-pressed="false" title="हिन्दी" aria-label="Hindi">हि</button><button id="len" aria-pressed="false" title="English" aria-label="English">E</button></div>
  <input id="jump" placeholder="Search" inputmode="numeric" aria-label="Search verses or jump to verse number">

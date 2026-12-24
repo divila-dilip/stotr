@@ -83,7 +83,28 @@
       "cat": "stotralu",
       "t": { "te": "శ్రీ పంచముఖ హనుమాన్ కవచమ్", "hi": "श्री पंचमुख हनुमान कवच", "en": "Sri Panchamukha Hanumat Kavacham" },
       "k": "Sri Panchamukha Hanumat Kavacham శ్రీ పంచముఖ హనుమాన్ కవచమ్ श्री पंचमुख हनुमान कवच"
-    } 
+    },
+    {
+      "file": "Sri_Kaala_Bhairava_Ashtakam.html",
+      "g": "✦",
+      "cat": "stotralu",
+      "t": { "te": "శ్రీ కాలభైరవాష్టకం", "hi": "श्री कालभैरवाष्टकम्", "en": "Sri Kaala Bhairava Ashtakam" },
+      "k": "Sri Kaala Bhairava Ashtakam శ్రీ కాలభైరవాష్టకం श्री कालभैरवाष्टकम्"
+    },
+    {
+      "file": "Sri_Narasimha_Kavacha_Stotram.html",
+      "g": "✦",
+      "cat": "stotralu",
+      "t": { "te": "శ్రీ నరసింహ కవచ స్తోత్రమ్", "hi": "श्री नरसिंह कवच स्तोत्रम्", "en": "Sri Narasimha Kavacha Stotram" },
+      "k": "Sri Narasimha Kavacha Stotram శ్రీ నరసింహ కవచ స్తోత్రమ్ श्री नरसिंह कवच स्तोत्रम्"
+    },
+    {
+      "file": "Sri_Satyanarayana_Ashtottara_Shatanamavali.html",
+      "g": "✦",
+      "cat": "stotralu",
+      "t": { "te": "శ్రీ సత్యనారాయణ అష్టోత్తర శతనామావళిః", "hi": "श्री सत्यनारायण अष्टोत्तर शतनामावलिः", "en": "Sri Satyanarayana Ashtottara Shatanamavali" },
+      "k": "Sri Satyanarayana Ashtottara Shatanamavali శ్రీ సత్యనారాయణ అష్టోత్తర శతనామావళిః श्री सत्यनारायण अष्टोत्तर शतनामावलिः"
+    }  
   ],
   "soon": {
     "te": ["కథలు", "వేదాలు", "ఉపనిషత్తులు"],
