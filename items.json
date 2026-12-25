@@ -4,7 +4,8 @@
     { "id": "stotralu", "t": { "te": "స్తోత్రాలు", "hi": "स्तोत्र", "en": "Stotras" } },
     { "id": "vedalu", "t": { "te": "వేదాలు", "hi": "वेद", "en": "Vedas" } },
     { "id": "upanishattulu", "t": { "te": "ఉపనిషత్తులు", "hi": "उपनिषद", "en": "Upanishads" } },
-    { "id": "neeti-padyalu", "t": { "te": "నీతి పద్యాలు", "hi": "नीति पद्य", "en": "Neeti Padyalu" } }
+    { "id": "neeti-padyalu", "t": { "te": "నీతి పద్యాలు", "hi": "नीति पद्य", "en": "Neeti Padyalu" } },
+    { "id": "patriotic-songs", "t": { "te": "దేశభక్తి గీతాలు", "hi": "देशभक्ति गीत", "en": "Patriotic Songs" } }
   ],
   "items": [
     {
@@ -104,7 +105,14 @@
       "cat": "stotralu",
       "t": { "te": "శ్రీ సత్యనారాయణ అష్టోత్తర శతనామావళిః", "hi": "श्री सत्यनारायण अष्टोत्तर शतनामावलिः", "en": "Sri Satyanarayana Ashtottara Shatanamavali" },
       "k": "Sri Satyanarayana Ashtottara Shatanamavali శ్రీ సత్యనారాయణ అష్టోత్తర శతనామావళిః श्री सत्यनारायण अष्टोत्तर शतनामावलिः"
-    }  
+    },
+    {
+      "file": "Rashtriya_Swayamsevak_Sangh_Prarthana.html",
+      "g": "🇮🇳",
+      "cat": "patriotic-songs",
+      "t": { "te": "రాష్ట్రీయ స్వయంసేవక్ సంఘ్ ప్రార్థన", "hi": "राष्ट्रीय स्वयंसेवक संघ प्रार्थना", "en": "Rashtriya Swayamsevak Sangh Prarthana" },
+      "k": "Rashtriya Swayamsevak Sangh Prarthana రాష్ట్రీయ స్వయంసేవక్ సంఘ్ ప్రార్థన राष्ट्रीय स्वयंसेवक संघ प्रार्थना"
+    }   
   ],
   "soon": {
     "te": ["కథలు", "వేదాలు", "ఉపనిషత్తులు"],
